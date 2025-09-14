@@ -1,0 +1,26 @@
+/* .no-transactions {
+  text-align: center;
+  padding: 40px;
+  color: #555;
+}
+
+.no-transactions-icon {
+  font-size: 70px;
+  color: #888;
+  margin-bottom: 10px;
+} */
+
+.no-transactions {
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* Center vertically */
+  padding: 40px;
+  align-items: center; /* Center horizontally */
+  text-align: center; /* Center text */
+}
+
+.no-transactions-icon {
+  font-size: 6rem; /* Increase icon size */
+  margin-bottom: 10px; /* Add spacing */
+  color: #3498db; /* Optional: Change color */
+}
